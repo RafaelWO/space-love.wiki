@@ -1,5 +1,3 @@
-# Welcome to the space-love wiki!
-
 ## Enemy level (ship color)
 
 | Lvl 1 | Lvl 2 | Lvl 3 | Lvl 4 |
